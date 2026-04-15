@@ -3,7 +3,7 @@ title: "初投稿: GitHub Copilotとの出会いとMMD,VRoidツールの開発 �
 emoji: "🤖"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["mmd", "vroid", "chromeextension"]
-published: false
+published: true
 ---
 
 ## はじめまして
@@ -196,3 +196,14 @@ Wasm (Web Assembly)という仕組みがあるようです。聞いたことあ�
 ## みたいな話
 
 長くなってきたので初稿はこれくらいで、個別には、また別記事で書こうと思います。
+
+## リリースした VRoid から MMD へのコンバーター
+
+実際にリリースしたコンバーターは、こちら
+[VRM to MMD Converter](https://nicodan-mmd.github.io/vrm2pmx-md/)
+紹介動画でバズッた話はまた別記事で
+
+## と記事を書いてるうちに
+
+首を長くして待っていた本命のChromeアドオン「ニコダン」の申請が通りました。
+まだ限定公開なので、アドレスは載せませんが、近いうちに・・・
